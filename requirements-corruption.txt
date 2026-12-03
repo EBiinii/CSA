@@ -1,0 +1,6 @@
+# Optional local ImageNet-C backend; ImageMagick/MagickWand also required.
+# Historical versions have not been verified.
+Wand
+opencv-python
+scipy
+scikit-image

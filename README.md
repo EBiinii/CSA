@@ -27,6 +27,19 @@ The original `corrupt.py` uses application probabilities, not severity values. I
 
 For local use, place your authorized research copy of `imagenetC.py` beside `evaluate.py` (excluded from Git by `.gitignore`), install the optional dependencies using `pip install -r requirements-corruption.txt`, and install the system ImageMagick/MagickWand library. The following new evaluation command applies one selected corruption only during evaluation:
 
+## ImageNet-C Corruptions
+
+The visual corruption experiments are based on the ImageNet-C corruption functions developed by Hendrycks and Dietterich (ICLR 2019).
+
+The original implementation is available at:
+
+https://github.com/hendrycks/robustness
+
+The corruption functions used in this study were adapted to accommodate an input image resolution of 100 × 100 pixels. The third-party source code is not redistributed in this repository.
+
+Users who wish to conduct visual corruption experiments should obtain the original implementation and adapt the corruption functions to the input resolution and interface used in this repository.
+
+
 ```bash
 python evaluate.py --test-dir data/test --checkpoint outputs/csa/checkpoint.pth --corruption gaussian_noise --probability 0.5 --severity 1
 ```
